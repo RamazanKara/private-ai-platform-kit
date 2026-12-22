@@ -1,4 +1,4 @@
-FROM python:3.14-alpine@sha256:2e740b2c28a426e74f11396c05e38afb3191acced75045b8d62df573c1dc8ce8 AS runtime
+FROM python:3.15-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b AS runtime
 
 # OCI image metadata. VCS_REF/IMAGE_SOURCE are wired from CI build-args; the
 # defaults keep labels meaningful for local/standalone builds.
